@@ -10,8 +10,8 @@
 计算机,计算机程序设计艺术 MMIX增补 ( etc.),pdf,112.32,否,否,"/Library/计算机/计算机程序与设计艺术/计算机程序设计艺术 MMIX增补 ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 计算机,计算机程序设计艺术 卷1 基本算法 第3版 (（美）高德纳著；李伯民，范明，蒋爱军译 etc.),pdf,101.14,否,否,"/Library/计算机/计算机程序与设计艺术/计算机程序设计艺术 卷1 基本算法 第3版 (（美）高德纳著；李伯民，范明，蒋爱军译 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 计算机,机器学习 (周志华-(书签带目录)),pdf,86.22,否,否,"/Library/计算机/人工智能/机器学习/机器学习 (周志华-(书签带目录)) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-计算机,AI提效手册豆包 即梦 剪映 飞书扣子5合1实操指南 (秋叶 刘晓阳),pdf,76.06,否,否,"/Library/AI提效手册豆包 即梦 剪映 飞书扣子5合1实操指南 (秋叶 刘晓阳) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-计算机,"Data-Driven Science and Engineering Machine Learning, Dynamical Systems, and Control (Steven L. Brunton, J. Nathan Kutz)",pdf,72.73,否,否,"/Library/自动化/Data-Driven Science and Engineering Machine Learning, Dynamical Systems, and Control (Steven L. Brunton, J. Nathan Kutz) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+计算机,AI提效手册豆包 即梦 剪映 飞书扣子5合1实操指南 (秋叶 刘晓阳),pdf,76.06,否,是,"/Library/AI提效手册豆包 即梦 剪映 飞书扣子5合1实操指南 (秋叶 刘晓阳) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+计算机,"Data-Driven Science and Engineering Machine Learning, Dynamical Systems, and Control (Steven L. Brunton, J. Nathan Kutz)",pdf,72.73,否,是,"/Library/自动化/Data-Driven Science and Engineering Machine Learning, Dynamical Systems, and Control (Steven L. Brunton, J. Nathan Kutz) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 计算机,CPU眼里的CC++,pdf,67.16,否,是,/Library/CPU眼里的CC++.pdf
 计算机,AI工程大模型应用开发实战,pdf,61.01,否,否,/Library/计算机/人工智能/agent/AI工程大模型应用开发实战.pdf
 计算机,"离散几何处理与应用 (鲍虎军, 黄劲, 刘利刚)",pdf,59.29,否,否,"/Library/计算机/算法/离散几何处理与应用 (鲍虎军, 黄劲, 刘利刚) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
@@ -47,7 +47,7 @@
 计算机,hello-algo 1.3.0 zh ruby,pdf,15.43,否,否,/Library/计算机/算法/Hello 算法/hello-algo_1.3.0_zh_ruby.pdf
 计算机,"图解机器学习算法 ([日]秋庭伸也, 杉山阿圣, 寺田学 著.郑明智, 图灵 译)",pdf,14.58,否,否,"/Library/计算机/人工智能/机器学习/图解机器学习算法 ([日]秋庭伸也, 杉山阿圣, 寺田学 著.郑明智, 图灵 译) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 计算机,图解SkillAI提效实战指南 (宝玉),pdf,14.0,否,否,"/Library/计算机/人工智能/agent/图解SkillAI提效实战指南 (宝玉) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-计算机,控制论 (（美）诺伯特·维纳著；刘佳译),epub,11.77,否,否,"/Library/自动化/控制论 (（美）诺伯特·维纳著；刘佳译) (z-library.sk, 1lib.sk, z-lib.sk).epub"
+计算机,控制论 (（美）诺伯特·维纳著；刘佳译),epub,11.77,否,是,"/Library/自动化/控制论 (（美）诺伯特·维纳著；刘佳译) (z-library.sk, 1lib.sk, z-lib.sk).epub"
 计算机,forward deployed engineering guide-v0.3.0,pdf,11.27,否,否,/Library/计算机/人工智能/agent/FED/forward_deployed_engineering_guide-v0.3.0.pdf
 计算机,机器学习个人笔记完整版v4.21,pdf,11.24,否,否,/Library/计算机/人工智能/机器学习/机器学习个人笔记完整版v4.21.pdf
 计算机,CPU通识课,pdf,11.01,否,否,/Library/计算机/硬件/CPU通识课.pdf
@@ -65,7 +65,7 @@
 计算机,lighthill report 1973,pdf,0.13,否,否,/Library/计算机/人工智能/神经网络/神经网络（b站讲义与资料）/lighthill_report_1973.pdf
 计算机,README,md,0.04,否,否,/Library/计算机/人工智能/agent/FED/README.md
 经济与金融,金融数学与金融计量分析学术研讨会论文集,pdf,91.83,否,否,/Library/金融数学与金融计量分析学术研讨会论文集.pdf
-经济与金融,"期权、期货及其他衍生产品(原书第11版) (约翰·赫尔 著, 王勇, 索吾林, 张翔 译)",pdf,83.56,否,否,"/Library/经济/期权、期货及其他衍生产品(原书第11版) (约翰·赫尔 著, 王勇, 索吾林, 张翔 译) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+经济与金融,"期权、期货及其他衍生产品(原书第11版) (约翰·赫尔 著, 王勇, 索吾林, 张翔 译)",pdf,83.56,否,是,"/Library/经济/期权、期货及其他衍生产品(原书第11版) (约翰·赫尔 著, 王勇, 索吾林, 张翔 译) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 经济与金融,The Tao of Trading How to Build Abundant Wealth in Any Market Condition (Simon Ree),pdf,74.94,否,否,"/Library/The Tao of Trading How to Build Abundant Wealth in Any Market Condition (Simon Ree) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 经济与金融,Financial algebra  advanced algebra with financial applications,pdf,53.07,否,否,/Library/Financial algebra  advanced algebra with financial applications.pdf
 经济与金融,打开量化投资的黑箱(原书第3版) (【美】里什·K.纳兰),pdf,16.0,否,是,"/Library/经济/打开量化投资的黑箱(原书第3版) (【美】里什·K.纳兰) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
@@ -91,14 +91,14 @@
 食品与化学,试毒小组：20世纪之交一位化学家全力以赴的食品安全征战 ( etc.),pdf,7.12,否,否,"/Library/食品检验检测技术专业用书/试毒小组：20世纪之交一位化学家全力以赴的食品安全征战 ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 食品与化学,"Carolyn Cobbold - A Rainbow Palate  How Chemical Dyes Changed the West’s Relationship with Food (2020, University of Chicago Press) [10.7208 9780226727196] - libgen.li",pdf,3.06,否,否,"/Library/食品检验检测技术专业用书/ Carolyn Cobbold - A Rainbow Palate_ How Chemical Dyes Changed the West’s Relationship with Food (2020, University of Chicago Press) [10.7208_9780226727196] - libgen.li.pdf"
 食品与化学,"屠场 = The Jungle ([美] 厄普顿·辛克莱 (Upton Sinclair), 薄景山 译)",epub,1.84,否,否,"/Library/食品检验检测技术专业用书/屠场 = The Jungle ([美] 厄普顿·辛克莱 (Upton Sinclair), 薄景山 译) (z-library.sk, 1lib.sk, z-lib.sk).epub"
-食品与化学,零基础化学体系化学习讲义,pdf,0.51,否,否,/Library/食品检验检测技术专业用书/化学基础用书_知识点/零基础化学体系化学习讲义.pdf
+食品与化学,零基础化学体系化学习讲义,pdf,0.51,否,是,/Library/食品检验检测技术专业用书/化学基础用书_知识点/零基础化学体系化学习讲义.pdf
 食品与化学,基础概念,pdf,0.29,否,否,/Library/食品检验检测技术专业用书/化学基础用书_知识点/基础概念.pdf
 食品与化学,陌生方程式的书写查缺补漏,docx,0.19,否,否,/Library/食品检验检测技术专业用书/化学基础用书_知识点/陌生方程式的书写查缺补漏.docx
 人文社科,"维特根斯坦传 天才之为责任 插图版 (（英）蒙克著；王宇光译, (英)瑞·蒙克著 , 王宇光译, 王宇光 etc.)",pdf,143.98,否,否,"/Library/维特根斯坦传 天才之为责任 插图版 (（英）蒙克著；王宇光译, (英)瑞·蒙克著 , 王宇光译, 王宇光 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,中信出版2020年度好书人文社科10册柏拉图与技术呆子人类与技术的创造性伙伴关系 大脑修复术 动物眼中的人类 狼的智慧我的25年荒野观狼之旅 燃烧的大洋1941-1942从突袭珍珠港到中途岛战役 人类大瘟疫一个世纪以来的全球性流行病 人类简史人类的诞生 丝绸之路上的帝国青铜时代至今的中央欧亚史 西方的困局欧洲与美国的当下危机 照护哈佛医师和阿尔茨海默病妻子的十年,pdf,117.68,否,否,/Library/中信出版2020年度好书人文社科10册柏拉图与技术呆子人类与技术的创造性伙伴关系 大脑修复术 动物眼中的人类 狼的智慧我的25年荒野观狼之旅 燃烧的大洋1941-1942从突袭珍珠港到中途岛战役 人类大瘟疫一个世纪以来的全球性流行病 人类简史人类的诞生 丝绸之路上的帝国青铜时代至今的中央欧亚史 西方的困局欧洲与美国的当下危机 照护哈佛医师和阿尔茨海默病妻子的十年.pdf
 人文社科,"大学语文 第11版 (徐中玉，齐森华，谭帆主编, Zhongyu Xu, Senhua Qi etc.)",pdf,116.51,否,否,"/Library/食品检验检测技术专业用书/大学公共课程/大学语文 第11版 (徐中玉，齐森华，谭帆主编, Zhongyu Xu, Senhua Qi etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,毛泽东思想和中国特色社会主义理论体系概论(2023版)【马工程重点教材】 (本书编写组),pdf,93.61,否,否,"/Library/食品检验检测技术专业用书/大学公共课程/毛泽东思想和中国特色社会主义理论体系概论(2023版)【马工程重点教材】 (本书编写组) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-人文社科,全球通史  从史前到21世纪  A Global History From Prehistory to the 21st Century,pdf,92.12,否,否,/Library/全球通史  从史前到21世纪  A Global History From Prehistory to the 21st Century.pdf
+人文社科,全球通史  从史前到21世纪  A Global History From Prehistory to the 21st Century,pdf,92.12,否,是,/Library/全球通史  从史前到21世纪  A Global History From Prehistory to the 21st Century.pdf
 人文社科,诸子百家系列套装【套装全二十册】(孟子、荀子、老子、列子、庄子、墨子、公孙龙子、韩非子、淮南子、鬼谷子、管子、孙子兵法、吴子 司马法、六韬、论语大学中庸、抱朴子内篇、孔子家语、黄帝四经 关尹子 尸子) (中华书局),pdf,57.74,否,否,/Library/诸子百家系列套装【套装全二十册】(孟子、荀子、老子、列子、庄子、墨子、公孙龙子、韩非子、淮南子、鬼谷子、管子、孙子兵法、吴子 司马法、六韬、论语大学中庸、抱朴子内篇、孔子家语、黄帝四经 关尹子 尸子) (中华书局).pdf
 人文社科,中国近现代史纲要 2023 年版 (本书编写组),pdf,50.63,否,否,"/Library/食品检验检测技术专业用书/大学公共课程/中国近现代史纲要 2023 年版 (本书编写组) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,得到 速通 100本经典 (得到听书 编著),pdf,29.43,否,否,"/Library/非专业用书/文史哲/杂篇/得到 速通 100本经典 (得到听书 编著) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
@@ -119,7 +119,7 @@
 人文社科,老子今注今译,pdf,6.47,否,否,/Library/老子今注今译.pdf
 人文社科,遣悲怀 (【法】安德烈·纪德),pdf,6.12,是,否,"/Library/非专业用书/文史哲/文集/纪德/遣悲怀 (【法】安德烈·纪德) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,悖论简史,epub,5.47,否,否,/Library/非专业用书/文史哲/杂篇/悖论简史.epub
-人文社科,汉译世界学术名著丛书A0315 [奥]维特根斯坦-逻辑哲学论（郭英译，商务印书馆1985） ([奥]维特根斯坦；郭英译),pdf,5.32,否,否,"/Library/汉译世界学术名著丛书A0315 [奥]维特根斯坦-逻辑哲学论（郭英译，商务印书馆1985） ([奥]维特根斯坦；郭英译) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+人文社科,汉译世界学术名著丛书A0315 [奥]维特根斯坦-逻辑哲学论（郭英译，商务印书馆1985） ([奥]维特根斯坦；郭英译),pdf,5.32,否,是,"/Library/汉译世界学术名著丛书A0315 [奥]维特根斯坦-逻辑哲学论（郭英译，商务印书馆1985） ([奥]维特根斯坦；郭英译) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,牛顿传（“普利策奖”入围作品，学界和读者翘首以待的牛顿传记，透过科学的历史仰望牛顿，透过牛顿的双眼洞悉世界）（图灵图书） (詹姆斯·格...,pdf,4.42,否,否,"/Library/非专业用书/文史哲/传记/牛顿传（“普利策奖”入围作品，学界和读者翘首以待的牛顿传记，透过科学的历史仰望牛顿，透过牛顿的双眼洞悉世界）（图灵图书） (詹姆斯·格... (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 人文社科,科学革命的结构,pdf,4.4,否,否,/Library/科学革命的结构.pdf
 人文社科,逻辑学(第2版)-人大哲学院逻辑学教研室,epub,3.23,否,否,/Library/非专业用书/文史哲/杂篇/逻辑学(第2版)-人大哲学院逻辑学教研室.epub
@@ -202,7 +202,7 @@
 数学,什么是数学：对思想和方法的基本研究(中文版第四版) (R·柯朗  H·罗宾),pdf,33.77,否,否,"/Library/数学/数学概论/什么是数学：对思想和方法的基本研究(中文版第四版) (R·柯朗  H·罗宾) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,华章数学译丛49-时间序列分析及应用：R语言(中文版.原书第2版)-[美]克莱尔-潘红宇(译)-机械工业出版社-2011,pdf,33.55,否,否,/Library/数学/华章数学译丛/华章数学译丛49-时间序列分析及应用：R语言(中文版.原书第2版)-[美]克莱尔-潘红宇(译)-机械工业出版社-2011.pdf
 数学,微积分之美伟大定理和天才的数学思维 (侯丹),pdf,29.51,否,否,"/Library/数学/数学概论/微积分之美伟大定理和天才的数学思维 (侯丹) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-数学,应用数学专业35年回顾与思考,pdf,27.99,否,否,/Library/应用数学专业35年回顾与思考.pdf
+数学,应用数学专业35年回顾与思考,pdf,27.99,否,是,/Library/应用数学专业35年回顾与思考.pdf
 数学,华章数学译丛04-数学建模(中文版.原书第3版)-[美]F.R.Giordano-机械工业出版社-2005,pdf,27.04,否,否,/Library/数学/华章数学译丛/华章数学译丛04-数学建模(中文版.原书第3版)-[美]F.R.Giordano-机械工业出版社-2005.pdf
 数学,数学分析 (第7版) 二合一 (精华典藏版) ([俄] B. A. 卓里奇),pdf,26.57,否,否,"/Library/数学/微积分（数学分析）/数学分析 (第7版) 二合一 (精华典藏版) ([俄] B. A. 卓里奇) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,"微积分学教程 三卷合一 (Г.М.菲赫金哥尔茨,ригорийМихайлович Фихтенгольц)",pdf,26.2,否,否,"/Library/数学/微积分（数学分析）/微积分学教程 三卷合一 (Г.М.菲赫金哥尔茨,ригорийМихайлович Фихтенгольц) (z-library.sk, 1lib.sk, z-lib.sk)(1).pdf"
@@ -234,11 +234,11 @@
 数学,"这才是好读的数学史 (【美】比尔·伯林霍夫, 【美】费尔南多·辜维亚, 胡坦)",pdf,8.94,否,否,"/Library/数学/数学概论/这才是好读的数学史 (【美】比尔·伯林霍夫, 【美】费尔南多·辜维亚, 胡坦) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,E037（代码Python软件实现）,pdf,8.84,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2021ABCDE五题/E037（代码Python软件实现）.pdf
 数学,概率导论（第二版·修订版） (Dimitri Bertsekas),pdf,8.0,否,否,"/Library/数学/概率/概率导论（第二版·修订版） (Dimitri Bertsekas) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-数学,数学分析3期中卷 原件整理与订正,pdf,7.69,否,否,/Library/数学分析3期中卷_原件整理与订正.pdf
+数学,数学分析3期中卷 原件整理与订正,pdf,7.69,否,是,/Library/数学分析3期中卷_原件整理与订正.pdf
 数学,A3-cumcm2022优秀论文,pdf,7.38,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2022ABCDE五题/优秀论文ABC/A/A3-cumcm2022优秀论文.pdf
 数学,假设检验手写板书,pdf,7.36,否,否,/Library/数学/数学建模相关/数学建模/正课的视频配套的课件和代码（请解压后再打开）/第5讲. 相关系数/扩展资料/假设检验手写板书.pdf
 数学,纯数学教程（第9版） (戈弗雷•哈代),pdf,7.35,否,否,"/Library/数学/微积分（数学分析）/纯数学教程（第9版） (戈弗雷•哈代) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-数学,DeepSeek读懂AI时代的底层逻辑,pdf,7.18,否,否,/Library/数学/数学概论/DeepSeek读懂AI时代的底层逻辑.pdf
+数学,DeepSeek读懂AI时代的底层逻辑,pdf,7.18,否,是,/Library/数学/数学概论/DeepSeek读懂AI时代的底层逻辑.pdf
 数学,D034,pdf,7.17,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2021ABCDE五题/D034.pdf
 数学,数模新版视频课程第9讲.分类模型,pdf,7.12,否,否,/Library/数学/数学建模相关/数学建模/正课的视频配套的课件和代码（请解压后再打开）/第9讲. 分类模型/数模新版视频课程第9讲.分类模型.pdf
 数学,C1 成分数据分析CLR（层次聚类 SVM）,pdf,6.99,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2022ABCDE五题/优秀论文ABC/C/C1 成分数据分析CLR（层次聚类 SVM）.pdf
@@ -271,7 +271,7 @@
 数学,C085,pdf,3.74,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2021ABCDE五题/2021年大学生国赛优秀论文/C085.pdf
 数学,E014（代码用matlab软件实现）,pdf,3.67,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2021ABCDE五题/E014（代码用matlab软件实现）.pdf
 数学,E014,pdf,3.66,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2021ABCDE五题/2021年大学生国赛优秀论文/E014.pdf
-数学,Amann and Escher - Analysis - II (1998) (Amann and Escher),pdf,3.65,否,否,"/Library/数学/微积分（数学分析）/Amann and Escher - Analysis - II (1998) (Amann and Escher) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+数学,Amann and Escher - Analysis - II (1998) (Amann and Escher),pdf,3.65,否,是,"/Library/数学/微积分（数学分析）/Amann and Escher - Analysis - II (1998) (Amann and Escher) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,"Beautiful Math The Surprisingly Simple Ideas behind the Digital Revolution in How We Live, Work, and Communicate (Chris Bernhardt)",epub,3.65,否,否,"/Library/数学/数学概论/Beautiful Math The Surprisingly Simple Ideas behind the Digital Revolution in How We Live, Work, and Communicate (Chris Bernhardt).epub"
 数学,常微分方程习题集 (А.Ф.菲利波夫),pdf,3.62,否,否,"/Library/数学/微积分（数学分析）/常微分方程习题集 (А.Ф.菲利波夫) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,数模新版视频课程第7讲：多元线性回归分析,pdf,3.58,否,否,/Library/数学/数学建模相关/数学建模/正课的视频配套的课件和代码（请解压后再打开）/第7讲. 多元回归分析/数模新版视频课程第7讲：多元线性回归分析.pdf
@@ -298,7 +298,7 @@
 数学,数模新版视频课程第5讲.相关系数,pdf,2.28,否,否,/Library/数学/数学建模相关/数学建模/正课的视频配套的课件和代码（请解压后再打开）/第5讲. 相关系数/数模新版视频课程第5讲.相关系数.pdf
 数学,B226,pdf,2.23,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2023ABCDE五题/B226.pdf
 数学,A5,pdf,2.15,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2017ABCD四题/A5.pdf
-数学,"Analysis I (Herbert Amann, Joachim Escher)",pdf,2.1,否,否,"/Library/数学/微积分（数学分析）/Analysis I (Herbert Amann, Joachim Escher) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+数学,"Analysis I (Herbert Amann, Joachim Escher)",pdf,2.1,否,是,"/Library/数学/微积分（数学分析）/Analysis I (Herbert Amann, Joachim Escher) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 数学,聚类分析之系统聚类法,pdf,2.1,否,否,/Library/数学/数学建模相关/数学建模/正课的视频配套的课件和代码（请解压后再打开）/第10讲. 聚类模型/拓展资料/聚类分析之系统聚类法.pdf
 数学,B6,pdf,2.07,否,否,/Library/数学/数学建模相关/2016-2023年——全国大学生数学建模竞赛优秀论文/国赛优秀论文-CUMCM2017ABCD四题/B6.pdf
 数学,正态分布均值假设检验,pdf,2.07,否,否,/Library/数学/数学建模相关/数学建模/更新的模型配套的课件和代码（请解压后再打开）/更新8 正态分布均值假设检验/正态分布均值假设检验.pdf
@@ -491,9 +491,9 @@
 其他与科普,经典今注今译(老子 墨子 庄子)套装共三册,epub,1.48,否,否,/Library/经典今注今译(老子 墨子 庄子)套装共三册.epub
 其他与科普,基础：文件后缀+网络后缀全解 （系统适配+真伪网站辨别）,pdf,1.39,否,否,/Library/基础：文件后缀+网络后缀全解 （系统适配+真伪网站辨别）.pdf
 其他与科普,谁说我们要离婚,txt,0.83,是,否,/Library/其他/谁说我们要离婚.txt
-物理,"物理学基础 (David·哈里德, Robert·瑞斯尼克, Jearl·沃克)",pdf,177.89,否,否,"/Library/物理/物理学基础 (David·哈里德, Robert·瑞斯尼克, Jearl·沃克) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
-物理,新千年版：费曼物理学讲义（套装 补编习题集全5册）经久不衰的物理学高级科普读物 (费曼),epub,100.27,否,否,"/Library/物理/新千年版：费曼物理学讲义（套装 补编习题集全5册）经久不衰的物理学高级科普读物 (费曼) (z-library.sk, 1lib.sk, z-lib.sk).epub"
-物理,数学与自然科学之哲学 ([德]外尔 齐民友(译)),pdf,23.82,否,否,"/Library/物理/数学与自然科学之哲学 ([德]外尔 齐民友(译)) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+物理,"物理学基础 (David·哈里德, Robert·瑞斯尼克, Jearl·沃克)",pdf,177.89,否,是,"/Library/物理/物理学基础 (David·哈里德, Robert·瑞斯尼克, Jearl·沃克) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+物理,新千年版：费曼物理学讲义（套装 补编习题集全5册）经久不衰的物理学高级科普读物 (费曼),epub,100.27,否,是,"/Library/物理/新千年版：费曼物理学讲义（套装 补编习题集全5册）经久不衰的物理学高级科普读物 (费曼) (z-library.sk, 1lib.sk, z-lib.sk).epub"
+物理,数学与自然科学之哲学 ([德]外尔 齐民友(译)),pdf,23.82,否,是,"/Library/物理/数学与自然科学之哲学 ([德]外尔 齐民友(译)) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 物理,从一到无穷大,pdf,19.2,否,否,/Library/从一到无穷大.pdf
-物理,数学物理方法II（高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特),pdf,6.37,否,否,"/Library/物理/数学物理方法II（高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+物理,数学物理方法II（高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特),pdf,6.37,否,是,"/Library/物理/数学物理方法II（高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
 物理,数学物理方法 I （高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特),pdf,4.0,否,是,"/Library/物理/数学物理方法 I （高清文字版，带书签目录） ([德]R.柯朗 D.希尔伯特) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
